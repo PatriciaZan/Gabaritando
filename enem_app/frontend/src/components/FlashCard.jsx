@@ -110,26 +110,3 @@ export default function Flashcard({
     </div>
   );
 }
-
-// return (
-//   <NavLink to={`/viewFlashPage/${idd}`}>
-//     <div className={`flashcards-dashboard ${theme}`}>
-//       <p className="flashcards-dash-area">{area}</p>
-//       <div className="flashcard-inner-container">
-//         <div className="title-container">
-//           <h3 className="flashcards-dash-title">{term}</h3>
-//         </div>
-//       </div>
-//       <div className={`flashcards-dash-buttons ${theme}`}>
-//         <RxUpdate
-//           onClick={() => handleUpdate(id)}
-//           className="flashdash-icons"
-//         />
-//         <AiFillDelete
-//           onClick={() => handleDelete(id)}
-//           className="flashdash-icons"
-//         />
-//       </div>
-//     </div>
-//   </NavLink>
-// );

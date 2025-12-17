@@ -303,11 +303,16 @@ public class SessionService {
         session.setFinishedAt(OffsetDateTime.now());
         sessionRepository.save(session);
 
-        // montar per-question results
+        Set<Long> questionIds = attempts.stream().map(Attempt::getQuestionId).collect(Collectors.toSet());
+        List<Question> questions = questionRepository.findAllById(questionIds);
+        Map<Long, Question> questionMap = questions.stream()
+                .collect(Collectors.toMap(Question::getId, q -> q));
+
         List<PerQuestionResultDTO> perQuestion = attempts.stream().map(at -> {
+            Question q = questionMap.get(at.getQuestionId());
+
             int xpForAttempt = Optional.ofNullable(at.getXpEarned()).orElse(0);
             if (xpForAttempt == 0) {
-                Question q = questionRepository.findById(at.getQuestionId()).orElse(null);
                 Level lvl = (session.getLevelId() != null) ? levelRepository.findById(session.getLevelId()).orElse(null) : null;
                 if (q != null && lvl != null && q.getDifficulty() != null) {
                     xpForAttempt = calculateXp(q.getDifficulty().doubleValue(), lvl);
@@ -316,22 +321,15 @@ public class SessionService {
 
             return PerQuestionResultDTO.builder()
                     .questionId(at.getQuestionId())
+                    .questionText(q != null ? q.getText() : null)
+                    .alternatives(getMappingForQuestion(session, at.getQuestionId()))
                     .isCorrect(Boolean.TRUE.equals(at.getIsCorrect()))
                     .answerTimeMs(at.getAnswerTimeMs())
                     .xpEarned(xpForAttempt)
                     .build();
         }).collect(Collectors.toList());
 
-        // Agregações por Competency e por Skill (apenas métricas descritivas)
-        // Carrega todas as questões em batch para evitar N+1
-        Set<Long> questionIds = attempts.stream().map(Attempt::getQuestionId).collect(Collectors.toSet());
-        List<Question> questions = questionRepository.findAllById(questionIds);
-        Map<Long, Question> questionMap = questions.stream()
-                .collect(Collectors.toMap(Question::getId, q -> q));
-
-        // Map<competencyId, int[total, correct, wrong]>
         Map<Long, int[]> compMap = new HashMap<>();
-        // Map<skillId, int[total, correct, wrong]>
         Map<Long, int[]> skillMap = new HashMap<>();
 
         for (Attempt at : attempts) {
@@ -341,21 +339,20 @@ public class SessionService {
             Long compId = q.getCompetencyId();
             if (compId != null) {
                 int[] stats = compMap.computeIfAbsent(compId, k -> new int[3]);
-                stats[0]++; // total
-                if (Boolean.TRUE.equals(at.getIsCorrect())) stats[1]++; // correct
-                else stats[2]++; // wrong
+                stats[0]++;
+                if (Boolean.TRUE.equals(at.getIsCorrect())) stats[1]++;
+                else stats[2]++;
             }
 
             Long skillId = q.getSkillId();
             if (skillId != null) {
                 int[] sstats = skillMap.computeIfAbsent(skillId, k -> new int[3]);
-                sstats[0]++; // total
-                if (Boolean.TRUE.equals(at.getIsCorrect())) sstats[1]++; // correct
-                else sstats[2]++; // wrong
+                sstats[0]++;
+                if (Boolean.TRUE.equals(at.getIsCorrect())) sstats[1]++;
+                else sstats[2]++;
             }
         }
 
-        //Busca em batch para preencher nomes/códigos
         Map<Long, String> competencyNames;
         if (!compMap.isEmpty()) {
             Set<Long> compIds = compMap.keySet();
@@ -380,7 +377,7 @@ public class SessionService {
             skillById = new HashMap<>();
         }
 
-        // Construir listas DTO (campos adicionais como nome/codigo/descrição preenchidos)
+        //Lista as competencias presentes na sessão
         List<CompetencySummaryDTO> perCompetency = compMap.entrySet().stream().map(e -> {
             final Long cid = e.getKey();
             int[] st = e.getValue();
@@ -391,7 +388,7 @@ public class SessionService {
 
             return CompetencySummaryDTO.builder()
                     .competencyId(cid)
-                    .competencyName(competencyNames.get(cid)) // preenchido via repository
+                    .competencyName(competencyNames.get(cid))
                     .totalQuestions(tot)
                     .correct(corr)
                     .wrong(wr)
@@ -399,6 +396,7 @@ public class SessionService {
                     .build();
         }).collect(Collectors.toList());
 
+        //Lista as habilidades presente na sessão
         List<SkillSummaryDTO> perSkill = skillMap.entrySet().stream().map(e -> {
             final Long sid = e.getKey();
             int[] st = e.getValue();
@@ -413,7 +411,7 @@ public class SessionService {
 
             return SkillSummaryDTO.builder()
                     .skillId(sid)
-                    .skillCode(code) // preenchido via repository
+                    .skillCode(code)
                     .skillDescription(desc)
                     .totalQuestions(tot)
                     .correct(corr)
@@ -422,7 +420,6 @@ public class SessionService {
                     .build();
         }).collect(Collectors.toList());
 
-        // construir resposta final
         return SessionFinishResponseDTO.builder()
                 .sessionId(sessionId)
                 .totalQuestions(total)

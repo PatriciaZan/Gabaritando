@@ -465,7 +465,7 @@ export default function FlashcardPage() {
               placeholder="Digite a descrição ou dados do flashcard"
               error={textarea.error}
               rows="3"
-              maxLength={120}
+              maxLength={250}
               required
             />
             {newEmptyCard.error && (

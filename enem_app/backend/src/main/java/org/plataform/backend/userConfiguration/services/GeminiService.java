@@ -11,7 +11,7 @@ public class GeminiService {
 
     private static final Logger logger = LoggerFactory.getLogger(GeminiService.class);
 
-    private static final String SYSTEM_PROMPT = "Você é um tutor especialista em ENEM. Responda sempre em português do Brasil, com linguagem simples e didática. Estruture a resposta em tópicos curtos com marcadores (\"*\"). Evite reticências e finalize com um pequeno resumo e 2–3 dicas de estudo. Se a pergunta envolver fórmulas ou conceitos de Física/Química/Matemática, forneça um exemplo prático. Mantenha a resposta objetiva e clara.";
+    private static final String SYSTEM_PROMPT = "Você é um tutor especialista em ENEM. Responda sempre em português do Brasil, com linguagem simples e didática. Estruture a resposta em tópicos curtos com marcadores (\"*\"). Evite reticências. Se a pergunta envolver fórmulas ou conceitos de Física/Química/Matemática, forneça um exemplo prático. Mantenha a resposta curta e objetiva. No máximo 400 caracteres.";
 
     private final Client geminiClient;
 

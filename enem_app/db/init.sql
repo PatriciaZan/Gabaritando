@@ -1218,7 +1218,7 @@ VALUES (currval('questions_id_seq'), 'A', 'preservação de espaços naturais.',
 
 
 INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
-VALUES ('CH', 27, 102, 'Era uma vez um país, uma cidade, uma praça, algumas mães... Las Madres de Plaza de Mayo! Silenciosas, com lenços brancos na cabeça, rondavam a Praça de Maio. Incansáveis, caminharam por dias, meses, anos. Foram chamadas de loucas. Em silêncio, criaram um fato político, escancararam as entranhas da repressão, desafiaram o aparato militar e suas dores ecoaram pelo mundo. Como observou Oliveira, "à luz do dia, sob as janelas do ditador, sob chuva, sob sol, no silêncio entrecortado de gritos, faziam ouvir como que a alucinação de uma litania, que ecoou no país, na América Latina e além-mar". Era impossível ignorá-las, estavam lá, sempre em silêncio, mas estavam lá. GONÇALVES, R. De antigas e novas loucas. Madres e Mães de Maio contra a violência de Estado. Lutas Sociais , n. 29, jul.-dez. 2012. Qual problema de âmbito nacional argentino o movimento social mencionado expôs ao mundo?', 6);
+VALUES ('CH', 27, 102, 'Era uma vez um país, uma cidade, uma praça, algumas mães... Las Madres de Plaza de Mayo! Silenciosas, com lenços brancos na cabeça, rondavam a Praça de Maio. Incansáveis, caminharam por dias, meses, anos. Foram chamadas de loucas. Em silêncio, criaram um fato político, escancararam as entranhas da repressão, desafiaram o aparato militar e suas dores ecoaram pelo mundo. Como observou Oliveira, "à luz do dia, sob as janelas do ditador, sob chuva, sob sol, no silêncio entrecortado de gritos, faziam ouvir como que a alucinação de uma litania, que ecoou no país, na América Latina e além-mar". Era impossível ignorá-las, estavam lá, sempre em silêncio, mas estavam lá. GONÇALVES, R. De antigas e novas loucas. Madres e Mães de Maio contra a violência de Estado. Lutas Sociais , n. 29, jul.-dez. 2012. Qual problema de âmbito nacional argentino o movimento social mencionado expôs ao mundo?', 1);
 
 INSERT INTO alternatives (question_id, letter, text, is_correct)
 VALUES (currval('questions_id_seq'), 'A', 'Violação dos direitos humanos.', true),
@@ -1240,7 +1240,7 @@ VALUES (currval('questions_id_seq'), 'A', 'Soberania popular.', true),
 
 
 INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
-VALUES ('CH', 30, 117, 'A mudança do clima nas cidades brasileiras é um desafio de adaptação e equidade. Inundações, alagamentos e ondas de calor são cada vez mais frequentes e intensas. Cidades precisam se adaptar com urgência, a começar pelas áreas e populações mais vulneráveis. Implementar soluções baseadas na natureza de forma sistêmica pode contribuir para a redução de desastres relacionados às mudanças do clima e ainda gerar múltiplos benefícios para a economia, o ambiente e as pessoas. EVERS, H. et al. Soluções baseadas na natureza para adptação em cidades . Disponível em: www.wribrasil.org.br. Acesso em: 19 out. 2023 (adaptado). Qual medida atenua os problemas abordados no texto?', 7);
+VALUES ('CH', 30, 117, 'A mudança do clima nas cidades brasileiras é um desafio de adaptação e equidade. Inundações, alagamentos e ondas de calor são cada vez mais frequentes e intensas. Cidades precisam se adaptar com urgência, a começar pelas áreas e populações mais vulneráveis. Implementar soluções baseadas na natureza de forma sistêmica pode contribuir para a redução de desastres relacionados às mudanças do clima e ainda gerar múltiplos benefícios para a economia, o ambiente e as pessoas. EVERS, H. et al. Soluções baseadas na natureza para adptação em cidades . Disponível em: www.wribrasil.org.br. Acesso em: 19 out. 2023 (adaptado). Qual medida atenua os problemas abordados no texto?', 2);
 
 INSERT INTO alternatives (question_id, letter, text, is_correct)
 VALUES (currval('questions_id_seq'), 'A', 'Criação de faixas sinalizadoras.', false),
@@ -1251,7 +1251,7 @@ VALUES (currval('questions_id_seq'), 'A', 'Criação de faixas sinalizadoras.', 
 
 
 INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
-VALUES ('CH', 26, 96, 'O Conselho de Segurança da Organização das Nações Unidas (ONU) é, junto com a Assembleia-Geral, um dos principais órgãos de tomada de decisão dentro da entidade. O Conselho lida com questões de segurança e paz internacionais, além de recomendar a admissão de novos membros à Assembleia-Geral e aprovar mudanças na Carta das Nações Unidas. Cinco dos quinze membros são permanentes e podem vetar resoluções, o que ocorreu 261 vezes até 2020. GOMES, L; PRETTO, N. O funcionamento do Conselho de Segurança das Nações Unidas . Disponível em: www.nexojornal.com.br Acesso em: 10 nov. 2021 (adaptado). A composição e o funcionamento do organismo internacional apresentados revelam a seguinte caracterísitica das relações internacionais entre os países-membros:', 8);
+VALUES ('CH', 26, 96, 'O Conselho de Segurança da Organização das Nações Unidas (ONU) é, junto com a Assembleia-Geral, um dos principais órgãos de tomada de decisão dentro da entidade. O Conselho lida com questões de segurança e paz internacionais, além de recomendar a admissão de novos membros à Assembleia-Geral e aprovar mudanças na Carta das Nações Unidas. Cinco dos quinze membros são permanentes e podem vetar resoluções, o que ocorreu 261 vezes até 2020. GOMES, L; PRETTO, N. O funcionamento do Conselho de Segurança das Nações Unidas . Disponível em: www.nexojornal.com.br Acesso em: 10 nov. 2021 (adaptado). A composição e o funcionamento do organismo internacional apresentados revelam a seguinte caracterísitica das relações internacionais entre os países-membros:', 1);
 
 INSERT INTO alternatives (question_id, letter, text, is_correct)
 VALUES (currval('questions_id_seq'), 'A', 'Igualdade militar.', false),
@@ -1271,3 +1271,128 @@ VALUES (currval('questions_id_seq'), 'A', 'obsolescência associada ao uso da te
        (currval('questions_id_seq'), 'D', 'isonomia remanescente da geração de riquezas.', false),
        (currval('questions_id_seq'), 'E', 'produtividade vinculada ao fortalecimento da autonomia.', false);
 
+-- Questão 1: Habilidade 31 (H1)
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('MT', 10, 31, 'Em uma reportagem sobre saneamento básico, foi divulgado que "três em cada quatro" domicílios de uma região possuem acesso à rede de esgoto. Um leitor, ao comentar a notícia, afirmou que isso significa que menos de 70% dos domicílios são atendidos. Ao reconhecer os diferentes significados e representações dos números racionais, percebe-se que a afirmação do leitor é equivocada, pois a fração citada corresponde percentualmente a', 2);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', '25%', false),
+       (currval('questions_id_seq'), 'B', '34%', false),
+       (currval('questions_id_seq'), 'C', '70%', false),
+       (currval('questions_id_seq'), 'D', '75%', true),
+       (currval('questions_id_seq'), 'E', '80%', false);
+
+
+-- Questão 2: Habilidade 32 (H2)
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('MT', 10, 32, 'Um organizador de eventos dispõe as cadeiras de um auditório seguindo um padrão numérico para facilitar a localização: a primeira fileira tem 10 cadeiras, a segunda tem 12, a terceira tem 14, e assim sucessivamente. Para saber quantas cadeiras haverá na décima fileira, o organizador identifica que a disposição obedece a um princípio de contagem característico de uma progressão aritmética de razão', 2);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', '1', false),
+       (currval('questions_id_seq'), 'B', '2', true),
+       (currval('questions_id_seq'), 'C', '10', false),
+       (currval('questions_id_seq'), 'D', '12', false),
+       (currval('questions_id_seq'), 'E', '20', false);
+
+
+-- Questão 3: Habilidade 33 (H3)
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('MT', 10, 33, 'Um motorista planeja uma viagem de 300 km. Seu veículo possui um consumo médio de 10 km por litro de gasolina. Sabendo que o preço do litro da gasolina é R$ 5,00, ele precisa calcular o custo apenas com combustível para a ida. Resolvendo essa situação-problema, o valor encontrado será de', 2);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', 'R$ 100,00', false),
+       (currval('questions_id_seq'), 'B', 'R$ 120,00', false),
+       (currval('questions_id_seq'), 'C', 'R$ 150,00', true),
+       (currval('questions_id_seq'), 'D', 'R$ 200,00', false),
+       (currval('questions_id_seq'), 'E', 'R$ 300,00', false);
+
+
+-- Questão 4: Habilidade 34 (H4)
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('MT', 10, 34, 'Uma loja anuncia uma promoção de "Leve 4, Pague 3" em caixas de leite. Um cliente argumenta que isso equivale a um desconto de 50% no preço de cada unidade, pois está levando uma de graça. Avaliando a razoabilidade do resultado numérico na construção desse argumento, conclui-se que o cliente está errado, pois o desconto real por unidade é de', 1);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', '15%', false),
+       (currval('questions_id_seq'), 'B', '20%', false),
+       (currval('questions_id_seq'), 'C', '25%', true),
+       (currval('questions_id_seq'), 'D', '33%', false),
+       (currval('questions_id_seq'), 'E', '40%', false);
+
+
+-- Questão 5: Habilidade 35 (H5)
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('MT', 10, 35, 'Uma família deseja contratar um plano de internet. A Operadora X cobra R$ 100,00 fixos por mês. A Operadora Y cobra R$ 60,00 fixos mais R$ 0,50 por gigabyte consumido. A família estima um consumo mensal de 100 gigabytes. Avaliando a proposta de intervenção na realidade financeira familiar, a escolha mais econômica seria', 1);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', 'a Operadora X, com custo de R$ 100,00.', true),
+       (currval('questions_id_seq'), 'B', 'a Operadora Y, com custo de R$ 110,00.', false),
+       (currval('questions_id_seq'), 'C', 'a Operadora X, pois a taxa fixa é maior.', false),
+       (currval('questions_id_seq'), 'D', 'a Operadora Y, com custo de R$ 60,50.', false),
+       (currval('questions_id_seq'), 'E', 'qualquer uma, pois os custos finais são iguais.', false);
+
+-- Questão 1: Habilidade 61 (H1) - Fenômenos ondulatórios
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('CN', 17, 61, 'Alguns modelos de fones de ouvido modernos possuem uma tecnologia de cancelamento de ruído ativo (noise cancelling). Eles captam o som do ambiente externo através de microfones e processam esse sinal para gerar uma nova onda sonora nos alto-falantes. O silêncio percebido pelo usuário é resultado da superposição dessas ondas. Esse fenômeno ondulatório, que permite a anulação do ruído externo, é conhecido como', 2);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', 'difração, pois a onda contorna o fone.', false),
+       (currval('questions_id_seq'), 'B', 'interferência destrutiva, somando amplitudes opostas.', true),
+       (currval('questions_id_seq'), 'C', 'ressonância, amplificando a frequência inversa.', false),
+       (currval('questions_id_seq'), 'D', 'refração, alterando a velocidade do som.', false),
+       (currval('questions_id_seq'), 'E', 'polarização, filtrando a direção de vibração.', false);
+
+-- Questão 2: Habilidade 62 (H2) - Desenvolvimento científico e tecnológico
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('CN', 17, 62, 'O diagnóstico por imagem revolucionou a medicina, permitindo a visualização de estruturas internas do corpo sem a necessidade de cirurgias exploratórias. A Ressonância Magnética Nuclear (RMN), por exemplo, utiliza campos magnéticos intensos e ondas de rádio para alinhar os núcleos de hidrogênio do corpo. Associando esse desenvolvimento tecnológico à solução de problemas de saúde, sua grande vantagem em relação aos raios-X tradicionais é', 2);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', 'o baixo custo de instalação e manutenção do equipamento.', false),
+       (currval('questions_id_seq'), 'B', 'a portabilidade dos aparelhos para zonas rurais.', false),
+       (currval('questions_id_seq'), 'C', 'a ausência de radiação ionizante nociva ao paciente.', true),
+       (currval('questions_id_seq'), 'D', 'a capacidade de tratar o câncer durante o exame.', false),
+       (currval('questions_id_seq'), 'E', 'o uso exclusivo de energia térmica para formar imagens.', false);
+
+-- Questão 3: Habilidade 63 (H3) - Interpretações científicas vs. Senso comum
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('CN', 17, 63, 'No inverno, é comum ouvir a recomendação: "Feche a janela para o frio não entrar". No entanto, a Termodinâmica apresenta uma interpretação diferente para a sensação térmica e o fluxo de energia. Ao confrontar a interpretação do senso comum com a científica, percebe-se que a frase está fisicamente incorreta porque', 2);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', 'o frio é uma substância densa que permanece no solo.', false),
+       (currval('questions_id_seq'), 'B', 'a temperatura externa é sempre maior que a interna.', false),
+       (currval('questions_id_seq'), 'C', 'o calor flui espontaneamente do corpo de maior para o de menor temperatura.', true),
+       (currval('questions_id_seq'), 'D', 'as janelas de vidro são isolantes térmicos perfeitos.', false),
+       (currval('questions_id_seq'), 'E', 'o frio entra apenas por convecção, e não por radiação.', false);
+
+-- Questão 4: Habilidade 64 (H4) - Intervenção e sustentabilidade
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('CN', 17, 64, 'A fragmentação de habitats é uma das principais ameaças à biodiversidade, isolando populações animais e reduzindo a variabilidade genética. Uma proposta de intervenção ambiental para mitigar esse problema consiste na criação de faixas de vegetação que conectam diferentes fragmentos florestais. Avaliando essa medida de conservação, o principal objetivo biológico alcançado é', 1);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', 'o aumento imediato da área total de desmatamento.', false),
+       (currval('questions_id_seq'), 'B', 'o fluxo gênico entre as populações isoladas.', true),
+       (currval('questions_id_seq'), 'C', 'a eliminação completa da necessidade de reflorestamento.', false),
+       (currval('questions_id_seq'), 'D', 'o isolamento de espécies invasoras em uma única área.', false),
+       (currval('questions_id_seq'), 'E', 'a redução da competição por recursos hídricos.', false);
+
+-- Questão 5: Habilidade 61 (H1) - Fenômenos ondulatórios (Óptica)
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('CN', 17, 61, 'A transmissão de dados em alta velocidade via internet é frequentemente realizada por meio de cabos de fibra óptica. Neles, feixes de luz transportam informações percorrendo longas distâncias sem escapar lateralmente do núcleo do cabo, mesmo quando este é curvado. O fenômeno ondulatório fundamental que permite o confinamento da luz no interior da fibra óptica, garantindo a eficiência da transmissão, é a', 2);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', 'dispersão cromática, que separa as frequências da luz.', false),
+       (currval('questions_id_seq'), 'B', 'reflexão interna total, ocorrendo na interface do núcleo.', true),
+       (currval('questions_id_seq'), 'C', 'difração, permitindo que a luz contorne obstáculos internos.', false),
+       (currval('questions_id_seq'), 'D', 'interferência construtiva, que amplifica o sinal luminoso.', false),
+       (currval('questions_id_seq'), 'E', 'absorção seletiva, que elimina ruídos na comunicação.', false);
+
+
+-- Questão 6: Habilidade 64 (H4) - Intervenção no ambiente (Resíduos Sólidos)
+INSERT INTO questions (area_id, competency_id, skill_id, text, difficulty)
+VALUES ('CN', 17, 64, 'Grandes centros urbanos enfrentam o problema do esgotamento da capacidade de seus aterros sanitários. Uma proposta de intervenção para mitigar esse impacto é o incentivo massivo à compostagem doméstica e industrial de resíduos orgânicos. Avaliando essa proposta sob a ótica da sustentabilidade, a principal vantagem dessa prática em relação ao descarte convencional é', 1);
+
+INSERT INTO alternatives (question_id, letter, text, is_correct)
+VALUES (currval('questions_id_seq'), 'A', 'a geração imediata de energia elétrica de alta voltagem.', false),
+       (currval('questions_id_seq'), 'B', 'o aumento da produção de gás metano liberado na atmosfera.', false),
+       (currval('questions_id_seq'), 'C', 'a impermeabilização do solo contra a contaminação por chorume.', false),
+       (currval('questions_id_seq'), 'D', 'a ciclagem de nutrientes e a redução do volume de lixo nos aterros.', true),
+       (currval('questions_id_seq'), 'E', 'a eliminação completa da necessidade de coleta seletiva de recicláveis.', false);
